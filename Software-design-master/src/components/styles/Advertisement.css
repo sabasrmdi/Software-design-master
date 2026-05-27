@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.advertisement-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.advertisement-page{
+    background-color: rgb(250, 250, 250);
+    width: 550px;
+    max-width: 1200px;
+    height: 680px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 45px;
+    box-shadow: 0 10px 20px rgba(0.3, 0.3, 0.3, 0.3);
+}
+
+.advertisement-title{
+    font-size: 30px;
+    font-weight: 200;
+    margin-left: 175px;
+    margin-top: 50px;
+}
+
+.form{
+    display: flex;
+    margin: 10px 0px;
+}
+
+.form-group{
+    color: #8e8d8d;
+    margin: 10px;
+    display: flex;
+    align-items: end;  
+    flex-direction: column;
+}
+
+.form-group input{
+    border: 1px solid #969393;
+    background-color: #f0f0f0;
+    width: 150px;
+    height: 22pt;
+    border-radius: 8px;
+}
+
+.form-group label{
+    margin-bottom: 3px;
+}
+
+.Conditions-h2{
+    font-size: 23px;
+    font-weight: 100;
+    margin: 20px 0px;
+    margin-left: 390px;
+}
+.Conditions{
+    margin-bottom: 60px;
+}
+.Conditions-group{
+    margin: 5px;
+    color: #8e8d8d;
+    display: flex;  
+    align-items: end;
+}
+
+.Conditions-group label{
+    margin: 5px;
+    position: relative;
+    left: 430px;
+}
+
+.input1{
+    position: relative;
+    right: 14px;
+}
+.Conditions-group input{
+    border: 1px solid #969393;
+    background-color: #f0f0f0;
+    width: 310px;
+    height: 22pt;
+    border-radius: 5px;
+}
+
+.Description_h2{
+    font-size: 23px;
+    font-weight: 100;
+    margin-left: 270px;
+    position: relative;
+    bottom: 20px;
+}
+
+.description-text{
+    background-color:#f0f0f0 ;
+    border: 1px solid #7f7d7d;
+    border-radius: 12px;
+    margin-bottom: 40px;
+    margin-left: 30px;
+}
+
+.share-button{
+    font-size: 16px;
+    background-color: #9E99FF;
+    color: white;
+    height: 60px;
+    width: 200px;
+    border: none;
+    border-radius: 8px;
+    margin: 80px 0px 0px 150px;
+    position: relative;
+    bottom: 80px;
+}
+.share-button button:hover{
+    border: 1px solid rgb(67, 67, 255);
+    box-shadow: 0 0 5px #9E99FF ;
+}
+
+.share-button a{
+   color: white;
+   text-decoration: none;
+}

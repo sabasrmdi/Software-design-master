@@ -1,0 +1,17 @@
+[
+    {
+      "name": "Erfanaj@gmail.com",
+      "pass": "Erfan13",
+      "num" : "09138295366",
+      "logo" : "/images/erfan.png",
+      "type" : "employee"
+    },
+    {
+      "name": "Rezadg@gmail.com",
+      "pass": "reza13",
+      "num" : "09330379521",
+      "logo" : "/Images/erfan.png",
+      "type" : "employer"
+    }
+  ]
+  

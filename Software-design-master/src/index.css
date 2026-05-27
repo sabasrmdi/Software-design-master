@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  /* margin-top: 150px; */
+  background-color: lightgray;
+  
+  
+  /* height: fit-content; */
+  width: 100%;
+  /* margin: 30px; */ /* Try removing margin to see its effect */
+}
+
+.bg-purple-120{
+    background-color: #9E99FF;
+}

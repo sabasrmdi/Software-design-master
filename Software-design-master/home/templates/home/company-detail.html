@@ -1,0 +1,14 @@
+{% extends 'home/base.html' %}
+{% block title %} Job {% endblock %}
+{% block block %}
+<div>
+    <h2>{{ company.title }}</h2>
+    <h3>Email Address: {{ company.email }}</h3>
+    <h3>Location: {{ company.location }}</h3>
+    <h3>Type: {{ company.type }}</h3>
+    <h3>Phone: {{ company.phone }}</h3>
+    <h3>Website: {{ company.website }}</h3>
+    <h3>Descriptions: {{ company.description }}</h3>
+    <h3><a href="{% url 'home:company_ad' company.title %}">Company ads</a></h3>
+</div>
+{% endblock %}

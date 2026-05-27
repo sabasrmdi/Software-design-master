@@ -1,0 +1,20 @@
+{% extends 'authentication/base.html' %}
+{% block title %} Forgot Password {% endblock %}
+{% block header %} Forgot Password {% endblock %}
+{% block block %}
+<form action="" method="post">
+    {% csrf_token %}
+    {{ forgot.as_p }}
+    <br>
+    <input type="submit" value="SEND VERIFICATION CODE" title="Verification">
+    <input type="hidden" name="form_type" value="email">
+</form>
+<br>
+<form action="" method="post">
+    {% csrf_token %}
+    {{ verification.as_p }}
+    <br>
+    <input type="submit" value="REGISTER CODE" title="Register">
+    <input type="hidden" name="form_type" value="code">
+</form>
+{% endblock %}

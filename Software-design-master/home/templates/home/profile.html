@@ -1,0 +1,13 @@
+{% extends 'home/base.html' %}
+{% block title %} Profile {% endblock %}
+{% block block %}
+<form action="" method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <br>
+    <input type="submit" value="SUBMIT" title="Submit">
+</form>
+<button>
+    <a href="{% url 'auth:reset' %}">Change Password</a>
+</button>
+{% endblock %}

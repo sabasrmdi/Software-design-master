@@ -1,0 +1,10 @@
+{% extends 'authentication/base.html' %}
+{% block title %} Reset Password {% endblock %}
+{% block block %}
+<form action="" method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <br>
+    <input type="submit" value="CHANGE PASSWORD" title="Change">
+</form>
+{% endblock %}

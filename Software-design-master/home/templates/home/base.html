@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %} {% endblock %}</title>
+</head>
+<header>
+    <nav>
+        <a href="{% url 'home:home' %}" style="margin-right: 10px; font-size: x-large">
+            Home
+        </a>
+        {% block navbar %}
+
+        {% endblock %}
+    </nav>
+    {% include 'home/messages.html' %}
+</header>
+<body>
+
+<form action="{% url 'home:search' %}" method="get" style="margin-left: 1100px; ">
+    <input type="text" name="q" placeholder="Search jobs or name of companies">
+    <button type="submit">Search</button>
+</form>
+{% block block %} {% endblock %}
+</body>
+</html>

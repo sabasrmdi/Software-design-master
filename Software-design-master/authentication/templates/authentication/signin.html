@@ -1,0 +1,17 @@
+{% extends 'authentication/base.html' %}
+{% block title %} Sign In {% endblock %}
+{% block header %} Sign In Page {% endblock %}
+{% block block %}
+<form action="" method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <br>
+    <input type="submit" value="SIGN IN" title="Submit">
+</form>
+<br>
+<h4>
+    <a href="{% url 'auth:forgot' %}">
+        FORGOT YOUR PASSWORD?
+    </a>
+</h4>
+{% endblock %}

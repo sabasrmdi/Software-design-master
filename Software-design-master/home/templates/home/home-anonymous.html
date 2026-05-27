@@ -1,0 +1,25 @@
+{% extends 'home/base.html' %}
+{% block title %}
+Job Portal
+{% endblock %}
+{% block navbar %}
+<a href="{% url 'auth:sign_up' %}" style="margin-right: 10px; font-size: x-large">
+    Sign Up
+</a>
+<a href="{% url 'auth:sign_in' %}" style="margin-right: 10px; font-size: x-large">
+    Sign In
+</a>
+{% endblock %}
+{% block block %}
+{% for ad in ads %}
+<div>
+    <a href="{% url 'home:detail_ad' ad.id %}">
+    <h2>{{ ad.title }}</h2>
+    </a>
+    <h4>{{ ad.employer }}</h4>
+    <h4>{{ ad.location }}</h4>
+    <h4>{{ ad.type }} ({{ ad.salary }})</h4>
+</div>
+<br>
+{% endfor %}
+{% endblock %}

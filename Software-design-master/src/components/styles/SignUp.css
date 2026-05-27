@@ -1,0 +1,178 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;  
+  }
+  
+  .signup-container{
+      height: 91vh;
+      width: 200vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+  } */
+
+  #background{ 
+      background-image:linear-gradient(#9E99FF,#ececed);
+      background-repeat: no-repeat;
+      background-position: 525px 0px;
+      width: 1000px;
+      max-width: 1200px;
+      height: 625px;
+      display: flex;
+      border-radius: 45px;
+      box-shadow: 0 10px 20px rgba(0.5, 0.5, 0.5, 0.5);
+  }
+  
+  .signup_page{
+      background-color:white;
+      border: 2px solid #9E99FF;
+      width: 70%;
+      max-width: 1200px;
+      height: 625px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-top-left-radius: 45px;
+      border-top-right-radius: 85px;
+      border-bottom-right-radius: 85px;
+      border-bottom-left-radius: 45px;
+
+  }
+  
+  .signup_page form{
+      width: 70%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      margin-bottom: 0.05rem;
+      margin-right: 4rem;
+  }
+  .signup-title{
+      font-size: 50px;
+      position: relative;
+      bottom: 25px;
+      left: 180px;
+  } */
+  /* } */
+  
+  .form-group2{
+      display: flex;  
+      margin-bottom: 0.05rem;
+      margin-right: 0.05rem;
+      flex-direction: column;
+  }
+  
+  .form-group2 label{
+      font-size: large;
+      color: #3a3939;
+      position: relative;
+      left: 325px;
+      top: 30px;
+  
+  }
+  
+  .form-group2 input{
+      background-color: white;
+      border: 2px solid #cbc7c7;
+      border-radius: 10px;
+      height: 40px;
+      width: 300px;
+  }
+
+.form-group {
+  display: flex;
+  margin-bottom: 0.05rem;
+  margin-right: 0.05rem;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: large;
+  color: #3a3939;
+  position: relative;
+  left: 325px;
+  top: 30px;
+}
+
+.form-group input {
+  background-color: white;
+  border: 2px solid #cbc7c7;
+  border-radius: 10px;
+  height: 40px;
+  width: 300px;
+}
+
+.form-radio label {
+  color: #706f6f;
+}
+
+.form-radio input[type="radio"] {
+  appearance: none;
+  position: relative;
+  left: 5px;
+  top: 5px;
+  width: 20px;
+  height: 20px;
+  border: 1px solid #9e99ff;
+  border-radius: 5px;
+  outline: none;
+  transition: box-shadow 0.3s ease;
+}
+
+.form-radio input[type="radio"]:after {
+  content: "";
+  display: block;
+  width: 17px;
+  height: 17px;
+  margin: 0.6px auto;
+  border-radius: 5px;
+}
+
+.form-radio input[type="radio"]:checked:after {
+  background: #9e99ff;
+}
+
+.form-radio input[type="radio"]:hover:after {
+  box-shadow: 0px 0px 5px #9e99ff;
+}
+
+.div1,
+.div2 {
+  display: inline-block;
+  margin-top: 60px;
+  margin-left: 140px;
+}
+
+/* button{
+  .div1, .div2{
+    display: inline-block;
+    margin-top: 60px;
+    margin-left: 140px
+  }
+  
+  .button-form{
+      background-color: #9E99FF;
+      color: white;
+      height: 50px;
+      width: 180px;
+      border: none;
+      border-radius: 8px;
+      margin: 70px 0px 0px 50px;
+  }
+  .button-form button:hover{
+      border: 1px solid rgb(67, 67, 255);
+      box-shadow: 0 0 5px #9E99FF ;
+  } */
+  /* } */
+
+.button-form a{
+  text-decoration: none;
+  color: white;
+}  
+
+.bg-photo{
+  margin-top: 100px;
+}

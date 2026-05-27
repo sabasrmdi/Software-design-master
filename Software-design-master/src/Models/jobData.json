@@ -1,0 +1,65 @@
+[
+  {
+    "title": "FrontEnd developer",
+    "name": "DigiKala",
+    "address": "Tehran",
+    "logo": "/Images/images.png",
+    "type": "programming",
+    "time": "full time",
+    "advantages": "extra salary",
+    "site": "https://www.digikala.com/",
+    "desc": "Digikala is offering a compelling job opportunity that involves contributing to a leading e-commerce platform in Iran. This role likely includes engaging in innovative projects, leveraging technology to enhance customer experiences, and collaborating within a dynamic team. The job may involve diverse responsibilities within a fast-paced environment, offering a chance to be part of shaping the future of online retail in the region.",
+    "sex": "Men",
+    "education": "Masters",
+    "ability": "React"
+  , "jobdesc" : "A frontend job offer typically involves crafting engaging user interfaces and experiences using HTML, CSS, and JavaScript frameworks. Responsibilities may include collaborating with designers to implement visual elements and ensuring cross-browser compatibility. This role often demands a knack for optimizing website performance and staying updated on evolving web technologies to create seamless and intuitive user interactions."
+  },
+
+  {
+    "title": "BackEnd developer",
+    "name": "DigiKala",
+    "address": "Tehran",
+    "logo": "/Images/images.png",
+    "type": "programming",
+    "time": "full time",
+    "advantages": "extra salary",
+    "site": "https://www.digikala.com/",
+    "desc": "Digikala is offering a compelling job opportunity that involves contributing to a leading e-commerce platform in Iran. This role likely includes engaging in innovative projects, leveraging technology to enhance customer experiences, and collaborating within a dynamic team. The job may involve diverse responsibilities within a fast-paced environment, offering a chance to be part of shaping the future of online retail in the region.",
+    "sex": "Men",
+    "education": "Masters",
+    "ability": "Node js"
+  , "jobdesc" : " A backend job opportunity commonly revolves around developing and maintaining the server-side logic of web applications. It involves managing databases, handling user authentication, and creating robust APIs. Responsibilities often include optimizing the application for scalability, ensuring data security, and collaborating with frontend developers to build a cohesive system. Expertise in languages like Python, Java, or Node.js and familiarity with various databases are typically sought after for this role."
+  },
+
+  {
+    "title": "DevOps developer",
+    "name": "DigiKala",
+    "address": "Tehran",
+    "logo": "/Images/images.png",
+    "type": "programming",
+    "time": "full time",
+    "advantages": "extra salary",
+    "site": "https://www.digikala.com/",
+    "desc": "Digikala is offering a compelling job opportunity that involves contributing to a leading e-commerce platform in Iran. This role likely includes engaging in innovative projects, leveraging technology to enhance customer experiences, and collaborating within a dynamic team. The job may involve diverse responsibilities within a fast-paced environment, offering a chance to be part of shaping the future of online retail in the region.",
+    "sex": "Men",
+    "education": "Masters",
+    "ability": "Devops"
+  , "jobdesc" : "A DevOps role involves streamlining software development through automation, collaboration, and continuous integration/continuous deployment (CI/CD) pipelines. Responsibilities often include configuring and managing infrastructure, implementing monitoring and logging systems, and ensuring smooth deployment processes. This role focuses on fostering collaboration between development and operations teams, utilizing tools like Kubernetes, Docker, and cloud services to enhance efficiency and reliability in software delivery pipelines."
+  },
+
+  {
+    "title": "Driver",
+    "name": "DigiKala",
+    "address": "Tehran",
+    "logo": "/Images/images.png",
+    "type": "Driver",
+    "time": "full time",
+    "advantages": "extra salary",
+    "site": "https://www.digikala.com/",
+    "desc": "Digikala is offering a compelling job opportunity that involves contributing to a leading e-commerce platform in Iran. This role likely includes engaging in innovative projects, leveraging technology to enhance customer experiences, and collaborating within a dynamic team. The job may involve diverse responsibilities within a fast-paced environment, offering a chance to be part of shaping the future of online retail in the region.",
+    "sex": "Men",
+    "education": "Masters",
+    "ability": "Driver"
+  , "jobdesc" : "A driver job involves operating various vehicles to transport goods or passengers safely and efficiently. Responsibilities include adhering to traffic laws, maintaining vehicle cleanliness, and ensuring timely deliveries or pickups. Strong communication skills and a good knowledge of routes are essential, along with a valid driver's license and a clean driving record. This role often requires excellent time management and customer service skills to provide a smooth and reliable transportation service."
+  }
+]

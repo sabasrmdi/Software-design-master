@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cv-container{
+    height: 89.7vh;
+    width: 200vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cv-page{
+    background-color: rgb(250, 250, 250);
+    width: 480px;
+    max-width: 1000px;
+    height: 690px;
+    max-height: 1300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 45px ;
+    box-shadow: 0 10px 20px rgba(0.3, 0.3, 0.3, 0.3);
+}
+.profile-photo{
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 220px;
+    border: 1px solid #9E99FF;
+    border-radius: 20px;
+}
+
+
+.info{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.col1{
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.education{
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 200px;
+    border: 1px solid #9E99FF;
+    border-radius: 20px;
+}
+
+.work-experience{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 200px;
+    border: 1px solid #9E99FF;
+    border-radius: 20px;
+
+}
+
+.col2{
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.personal-info{
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 300px;
+    border: 1px solid #9E99FF;
+    border-radius: 20px;
+}
+
+.favorite-job{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 120px;
+    border: 1px solid #9E99FF;
+    border-radius: 20px;
+}
+
+.item{
+    margin: 8px;
+    width: 170px;
+    height: 25px;
+    background-color: #9E99FF;
+    border-radius: 12px;
+}
+.job-item{
+    margin-bottom: 5px;
+    width: 170px;
+    height: 65px;
+    background-color: #9E99FF;
+    border-radius: 12px;
+}
+.education div{
+    margin-bottom: 15px;
+}
+
+.work-experience div{
+    margin-bottom: 15px;
+}
+.cv-title{
+    margin-bottom: 18px;
+    margin-left: 120px;
+    font-size: 17px;
+    font-weight: 100;
+    color: rgb(69, 68, 68);
+}
+
+.personal-info h2{
+    margin: 0 0 15px 75px;
+}
+
+.favorite-job h2{
+    margin: 0 0 10px 25px;
+    
+}

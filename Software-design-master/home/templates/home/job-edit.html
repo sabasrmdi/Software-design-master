@@ -1,0 +1,13 @@
+{% extends 'home/base.html' %}
+{% block title %} Job {% endblock %}
+{% block block %}
+<form action="" method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <br>
+    <input type="submit" value="EDIT" title="Submit">
+</form>
+<button>
+    <a href="{% url 'home:delete_ad' pk %}">Delete this advertising</a>
+</button>
+{% endblock %}

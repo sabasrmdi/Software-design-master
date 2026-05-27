@@ -1,0 +1,25 @@
+{% extends 'home/base.html' %}
+{% block title %}
+    Home
+{% endblock %}
+{% block navbar %}
+    <a href="{% url 'home:profile' %}" style="margin-right: 10px; font-size: x-large">
+        {{ acc }}
+    </a>
+    <a href="{% url 'auth:sign_out' %}" style="margin-right: 10px; font-size: x-large">
+        Sign Out
+    </a>
+{% endblock %}
+{% block block %}
+{% for ad in ads %}
+<div>
+    <a href="{% url 'home:detail_ad' ad.id %}">
+    <h2>{{ ad.title }}</h2>
+    </a>
+    <h4>{{ ad.employer }}</h4>
+    <h4>{{ ad.location }}</h4>
+    <h4>{{ ad.type }} ({{ ad.salary }})</h4>
+</div>
+<br>
+{% endfor %}
+{% endblock %}

@@ -1,0 +1,16 @@
+{% extends 'home/base.html' %}
+{% block title %} Job {% endblock %}
+{% block block %}
+<div>
+    <h2>Job Title: {{ ad.title }}</h2>
+    <h3>Employer: <a href="{% url 'home:company' employer %}">{{ ad.employer }}</a></h3>
+    <h3>Location: {{ ad.location }}</h3>
+    <h3>Job Type: {{ ad.type }}</h3>
+    <h3>Salary: {{ ad.salary }}</h3>
+    <h3>Job Category: {{ ad.category }}</h3>
+    <h3>Work Experience: {{ ad.experience }}</h3>
+    <h3>Descriptions: {{ ad.description }}</h3>
+    <h3>Skills Needed: {{ ad.skills }}</h3>
+    <h3>Is Job Active: {% if ad.active %}Yes{% else %}No{% endif %}</h3>
+</div>
+{% endblock %}

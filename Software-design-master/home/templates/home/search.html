@@ -1,0 +1,16 @@
+{% extends 'authentication/base.html' %}
+{% block title %} Search {% endblock %}
+{% block header %} Search Page {% endblock %}
+{% block block %}
+{% for i in result %}
+<div>
+    <a href="{% url 'home:detail_ad' i.id %}">
+    <h2>{{ i.title }}</h2>
+    </a>
+    <h4>{{ i.employer }}</h4>
+    <h4>{{ i.location }}</h4>
+    <h4>{{ i.type }} ({{ i.salary }})</h4>
+</div>
+<br>
+{% endfor %}
+{% endblock %}
